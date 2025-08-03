@@ -1,0 +1,6 @@
+{
+  "title": "Yangi Kitob",
+  "author": "Muallif Ismi",
+  "description": "Kitob haqida qisqacha",
+  "category": "Badiiy"
+}
